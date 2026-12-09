@@ -15,6 +15,7 @@ void run() {
 	colCerchio2 = MakeColor(RandomInt(0, 256), RandomInt(0, 256), RandomInt(0, 256));
 	while (true) {
 		Clear(Black);
+		DrawString(IMM2D_WIDTH / 2, IMM2D_HEIGHT / 2, "Rimbalzo DVD", "Arial", 70, (MakeColor(RandomInt(0, 256), RandomInt(0, 256), RandomInt(0, 256))), true);
 		DrawCircle(x, y, raggio, colCerchio1, colCerchio2);
 		Wait(16);
 
