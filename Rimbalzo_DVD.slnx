@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Rimbalzo_DVD/Rimbalzo_DVD.vcxproj" Id="f7c92447-cfe6-4e6a-ac19-f636402035df" />
+</Solution>
